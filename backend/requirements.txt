@@ -1,0 +1,11 @@
+Django>=5.0
+djangorestframework>=3.15.0
+djangorestframework-simplejwt>=5.3.1
+django-cors-headers
+PyMySQL
+cryptography
+python-dotenv
+google-generativeai
+PyPDF2
+gunicorn
+whitenoise
